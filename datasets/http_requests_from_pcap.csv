@@ -1,0 +1,5 @@
+frame.time,ip.src,ip.dst,http.request.method,http.host,http.request.uri
+Sep 25\, 2025 14:49:24.160901000 IST,,,GET,localhost:8081,/
+Sep 25\, 2025 14:50:19.616232000 IST,,,GET,localhost:8081,/
+Sep 25\, 2025 14:50:19.626244000 IST,,,GET,localhost:8081,/vulnerabilities/sqli/?id=1&Submit=Submit
+Sep 25\, 2025 14:50:19.633440000 IST,,,GET,localhost:8081,/vulnerabilities/sqli/?id=1%27%20OR%20%271%27=%271&Submit=Submit

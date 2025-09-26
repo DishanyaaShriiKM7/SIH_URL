@@ -1,0 +1,10 @@
+version: "3"
+services:
+  dvwa:
+    image: vulnerables/web-dvwa:latest
+    ports:
+      - "8081:80"
+    environment:
+      MYSQL_USER: dvwa
+      MYSQL_PASS: dvwa
+      MYSQL_DB: dvwa
